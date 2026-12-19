@@ -36,8 +36,8 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 
 <table>
 <tr><td width="50%"><b><a href="https://github.com/Rrrayy/2048">方格智算 · 2048</a></b><br><sub>C++20 · Qt 6 · Expectimax</sub></td><td width="50%"><b><a href="https://github.com/Rrrayy/job-desk">Job Desk · 求职工作台</a></b><br><sub>Node.js · CLI · MCP</sub></td></tr>
-<tr><td><a href="https://github.com/Rrrayy/2048"><img width="100%" src="assets/demos/gameplay.gif" alt="AI 自动对局实录"></a></td><td><a href="https://github.com/Rrrayy/job-desk"><img width="100%" src="assets/demos/interview.png" alt="Job Desk 面试准备、题库与今日复习"></a></td></tr>
-<tr><td valign="top">固定种子测试 10,000 局，97.61% 达到 2048，90.71% 达到 4096。<br><br><a href="https://github.com/Rrrayy/2048/blob/main/docs/BENCHMARK.md">实验数据 ↗</a></td><td valign="top">从岗位投递到面试复盘，把真实面试题整理进题库，按计划复习。<br><br><a href="https://github.com/Rrrayy/job-desk/releases/latest">下载 Windows 便携版 ↗</a></td></tr>
+<tr><td><a href="assets/demos/2048-demo.gif"><img width="100%" src="assets/demos/2048-cover.png" alt="2048 自动对局，点击播放"></a></td><td><a href="https://github.com/Rrrayy/job-desk"><img width="100%" src="assets/demos/interview.png" alt="Job Desk 面试准备、题库与今日复习"></a></td></tr>
+<tr><td valign="top">固定种子测试 10,000 局，97.61% 达到 2048，90.71% 达到 4096。<br><br><a href="assets/demos/2048-demo.gif">播放对局</a> · <a href="https://github.com/Rrrayy/2048/blob/main/docs/BENCHMARK.md">实验数据 ↗</a></td><td valign="top">从岗位投递到面试复盘，把真实面试题整理进题库，按计划复习。<br><br><a href="https://github.com/Rrrayy/job-desk/releases/latest">下载 Windows 便携版 ↗</a></td></tr>
 </table>
 
 ## 技术栈
@@ -59,7 +59,7 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 	<img width="49%" src="https://streak-stats.demolab.com/?user=Rrrayy&theme=transparent&hide_border=true" alt="连续贡献记录">
 </p>
 
-![近期活跃趋势](https://github-readme-activity-graph.vercel.app/graph?username=Rrrayy&theme=github-compact&bg_color=00000000&line=8578ed&point=24ab94&color=8796a9&hide_border=true&area=true)
+![最近 31 天的 GitHub 贡献趋势](assets/activity.svg)
 
 <!-- extras:start -->
 <!-- extras:end -->

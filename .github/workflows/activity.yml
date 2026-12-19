@@ -1,0 +1,23 @@
+name: Refresh activity chart
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 16 * * *'
+permissions:
+  contents: write
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public contribution chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 assets/demos/activity.py
+      - name: Save changed chart
+        run: |
+          git add -- assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh public contribution chart"
+          git push origin HEAD:main
