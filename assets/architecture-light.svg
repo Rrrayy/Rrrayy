@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1010" viewBox="0 0 1100 1010" role="img" aria-label="EvidenceOps architecture">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#52617a" opacity=".23"/></pattern><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#007c69"/></marker></defs>
+<style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.flow{stroke-dasharray:5 9;animation:run 4s linear infinite}@keyframes run{to{stroke-dashoffset:-56}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+<rect width="100%" height="100%" rx="22" fill="#f6f8fc"/><rect width="100%" height="100%" rx="22" fill="url(#dots)"/><text x="40" y="56" fill="#172033" font-size="36" font-weight="600" text-anchor="start">EvidenceOps</text>
+<text x="1058" y="52" fill="#52617a" font-size="17" font-weight="600" text-anchor="end">SYSTEM ARCHITECTURE     /     SINGLE AGENT</text>
+<text x="42" y="104" fill="#007c69" font-size="16" font-weight="600" text-anchor="start">01</text>
+<text x="84" y="104" fill="#5646bb" font-size="17" font-weight="600" text-anchor="start">ACCESS &amp; RUN CONTROL</text>
+<path d="M340 98H1056" fill="none" stroke="#ccd5e3" stroke-width="2"/>
+<rect x="45" y="126" width="214" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="152" y="156" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Web console</text>
+<text x="152" y="181" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Next.js · SSE proxy</text>
+<rect x="291" y="126" width="204" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="393" y="156" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">FastAPI</text>
+<text x="393" y="181" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">HTTP · SSE</text>
+<rect x="527" y="126" width="266" height="74" fill="#ffffff" stroke="#007c69" stroke-width="1.6" rx="12"/><text x="660" y="156" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">DiagnosisService</text>
+<text x="660" y="181" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Run · cancel · commit</text>
+<rect x="825" y="126" width="230" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="940" y="156" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Evaluation</text>
+<text x="940" y="181" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">20 cases · review</text>
+<path d="M259 163H290" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M495 163H526" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M825 163H794" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<text x="42" y="250" fill="#007c69" font-size="16" font-weight="600" text-anchor="start">02</text>
+<text x="84" y="250" fill="#5646bb" font-size="17" font-weight="600" text-anchor="start">LANGGRAPH WORKFLOW</text>
+<path d="M340 244H1056" fill="none" stroke="#ccd5e3" stroke-width="2"/>
+<path d="M660 200V218H24V313H44" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1055 313H1076V218H758V201" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="45" y="276" width="178" height="74" fill="#ffffff" stroke="#5646bb" stroke-width="1.6" rx="12"/><text x="134" y="306" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Planning</text>
+<text x="134" y="331" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Tool selection</text>
+<path d="M223 313h29" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="253" y="276" width="178" height="74" fill="#ffffff" stroke="#5646bb" stroke-width="1.6" rx="12"/><text x="342" y="306" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Observation</text>
+<text x="342" y="331" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Read-only tools</text>
+<path d="M431 313h29" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="461" y="276" width="178" height="74" fill="#ffffff" stroke="#5646bb" stroke-width="1.6" rx="12"/><text x="550" y="306" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Knowledge</text>
+<text x="550" y="331" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Retrieval</text>
+<path d="M639 313h29" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="669" y="276" width="178" height="74" fill="#ffffff" stroke="#007c69" stroke-width="1.6" rx="12"/><text x="758" y="306" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Merge</text>
+<text x="758" y="331" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Run evidence</text>
+<path d="M847 313h29" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="877" y="276" width="178" height="74" fill="#ffffff" stroke="#5646bb" stroke-width="1.6" rx="12"/><text x="966" y="306" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Report</text>
+<text x="966" y="331" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Citations</text>
+<rect x="46" y="393" width="260" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="176" y="423" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Context planner</text>
+<text x="176" y="448" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Token budget · audit</text>
+<rect x="343" y="393" width="286" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="486" y="423" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">LLM gateway</text>
+<text x="486" y="448" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Mock · OpenAI compatible</text>
+<rect x="667" y="393" width="388" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="861" y="423" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Model connections</text>
+<text x="861" y="448" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Encrypted credentials · model selection</text>
+<path d="M134 350V392" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M966 350V370H243V392" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M306 430H342" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M667 430H630" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M450 393V381H18V262H92V275" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M583 393V381H1008V351" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<text x="42" y="516" fill="#007c69" font-size="16" font-weight="600" text-anchor="start">03</text>
+<text x="84" y="516" fill="#5646bb" font-size="17" font-weight="600" text-anchor="start">TOOL RUNTIME</text>
+<path d="M340 510H1056" fill="none" stroke="#ccd5e3" stroke-width="2"/>
+<path d="M342 350V360H1083V585H1056" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M550 350V360" fill="none" stroke="#007c69" stroke-width="2"/>
+<rect x="45" y="546" width="1010" height="74" fill="#ffffff" stroke="#5646bb" stroke-width="1.6" rx="12"/><text x="550" y="576" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">ToolRuntime</text>
+<text x="550" y="601" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Registry   /   schema validation   /   timeout   /   cooperative cancellation</text>
+<rect x="45" y="660" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="200" y="690" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Connectors</text>
+<text x="200" y="715" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Logs · metrics · configuration</text>
+<rect x="395" y="660" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="550" y="690" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Python adapter</text>
+<text x="550" y="715" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">C++20 CLI · registered logs</text>
+<rect x="745" y="660" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="900" y="690" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Knowledge search</text>
+<text x="900" y="715" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">BM25 · RRF · pgvector</text>
+<path d="M200 620V659" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M200 734V775" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M550 620V659" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M550 734V775" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M900 620V659" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M900 734V775" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="45" y="776" width="1010" height="74" fill="#ffffff" stroke="#007c69" stroke-width="1.6" rx="12"/><text x="550" y="806" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Evidence factory</text>
+<text x="550" y="831" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Source · observed time · version · content hash · archived snapshot</text>
+<path d="M45 813H9V365H758V351" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)" class="flow"/>
+<text x="42" y="896" fill="#007c69" font-size="16" font-weight="600" text-anchor="start">04</text>
+<text x="84" y="896" fill="#5646bb" font-size="17" font-weight="600" text-anchor="start">PERSISTENCE &amp; REPLAY</text>
+<path d="M340 890H1056" fill="none" stroke="#ccd5e3" stroke-width="2"/>
+<rect x="45" y="915" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="200" y="945" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Event history</text>
+<text x="200" y="970" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">SSE cursor · replay</text>
+<rect x="395" y="915" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="550" y="945" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Run archive</text>
+<text x="550" y="970" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">SQLite / PostgreSQL</text>
+<rect x="745" y="915" width="310" height="74" fill="#ffffff" stroke="#ccd5e3" stroke-width="1.6" rx="12"/><text x="900" y="945" fill="#172033" font-size="20" font-weight="600" text-anchor="middle">Semantic review</text>
+<text x="900" y="970" fill="#52617a" font-size="16" font-weight="400" text-anchor="middle">Claim · source · verdict</text>
+<path d="M355 952H394" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M705 952H744" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M660 201V210H1092V905H550V914" fill="none" stroke="#007c69" stroke-width="2" marker-end="url(#arr)" class="flow"/>
+</svg>

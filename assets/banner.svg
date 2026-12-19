@@ -1,66 +1,28 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rray — C++ Server-side and AI Agents">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%"   stop-color="#E11D2E"/>
-      <stop offset="32%"  stop-color="#96101F"/>
-      <stop offset="62%"  stop-color="#3A0A0F"/>
-      <stop offset="100%" stop-color="#0D1117"/>
-    </linearGradient>
-
-    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%"   stop-color="#FF3B3B" stop-opacity="0.55"/>
-      <stop offset="55%"  stop-color="#C1121F" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#C1121F" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="scrim" cx="50%" cy="50%" r="50%">
-      <stop offset="0%"   stop-color="#000000" stop-opacity="0.34"/>
-      <stop offset="70%"  stop-color="#000000" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <!-- crimson-to-black field -->
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="150" fill="url(#sheen)"/>
-  <ellipse cx="560" cy="130" rx="480" ry="200" fill="url(#orb)"/>
-  <ellipse cx="600" cy="140" rx="470" ry="150" fill="url(#scrim)"/>
-
-  <!-- fine grid / dot accents -->
-  <g fill="#ffffff" opacity="0.09">
-    <circle cx="80"  cy="60"  r="2.5"/><circle cx="140" cy="118" r="2"/><circle cx="196" cy="52" r="2"/>
-    <circle cx="1024" cy="70" r="2.5"/><circle cx="1082" cy="126" r="2"/><circle cx="1136" cy="56" r="2"/>
-    <circle cx="980" cy="170" r="2"/><circle cx="120" cy="180" r="2"/>
-  </g>
-  <g stroke="#FF6B6B" stroke-opacity="0.20" stroke-width="1.5" fill="none">
-    <path d="M36 36 H170 V86 H250"/>
-    <path d="M1164 36 H1046 V96 H966"/>
-    <circle cx="250" cy="86" r="3"/>
-    <circle cx="966" cy="96" r="3"/>
-  </g>
-
-  <!-- layered waves sinking into GitHub dark bg (#0d1117) -->
-  <path d="M0 214 C 200 164, 380 246, 600 220 C 820 194, 1000 258, 1200 206 L1200 320 L0 320 Z"
-        fill="#0d1117" opacity="0.35"/>
-  <path d="M0 248 C 220 202, 420 274, 640 246 C 860 218, 1030 284, 1200 238 L1200 320 L0 320 Z"
-        fill="#0d1117" opacity="0.70"/>
-  <path d="M0 250 C 220 204, 420 276, 640 248 C 860 220, 1030 286, 1200 240"
-        fill="none" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1.5"/>
-  <path d="M0 282 C 240 244, 460 300, 680 278 C 900 256, 1060 306, 1200 272 L1200 320 L0 320 Z"
-        fill="#0d1117"/>
-
-  <!-- name -->
-  <text x="600" y="144" text-anchor="middle"
-        font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif"
-        font-size="92" font-weight="800" fill="#ffffff" letter-spacing="4">Rray</text>
-
-  <!-- subtitle -->
-  <text x="600" y="188" text-anchor="middle"
-        font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Arial,sans-serif"
-        font-size="21" font-weight="500" fill="#FFF1F2" letter-spacing="5">C++ SERVER-SIDE · AI AGENT SYSTEMS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210" role="img" aria-label="Rray · C++ Systems and Agent Engineering">
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#a2afc4" opacity=".23"/></pattern><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#54dfbc"/></marker></defs>
+<style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.flow{stroke-dasharray:5 9;animation:run 4s linear infinite}@keyframes run{to{stroke-dashoffset:-56}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+<rect width="100%" height="100%" rx="22" fill="#0d1117"/><rect width="100%" height="100%" rx="22" fill="url(#dots)"/><text x="42" y="58" fill="#54dfbc" font-size="17" font-weight="600" text-anchor="start">SYSTEMS     /     AGENT ENGINEERING</text>
+<text x="39" y="137" fill="#f0f5ff" font-size="80" font-weight="600" text-anchor="start">Rray</text>
+<text x="43" y="178" fill="#a2afc4" font-size="22" font-weight="600" text-anchor="start">C++    ·    Python    ·    Agent Harness</text>
+<path d="M555 20 C710 20 725 185 835 185 S985 20 1100 20" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
+<path d="M555 28 C710 28 725 177 835 177 S985 28 1100 28" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 36 C710 36 725 169 835 169 S985 36 1100 36" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 44 C710 44 725 161 835 161 S985 44 1100 44" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 52 C710 52 725 153 835 153 S985 52 1100 52" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
+<path d="M555 60 C710 60 725 145 835 145 S985 60 1100 60" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 68 C710 68 725 137 835 137 S985 68 1100 68" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 76 C710 76 725 129 835 129 S985 76 1100 76" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 84 C710 84 725 121 835 121 S985 84 1100 84" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
+<path d="M555 92 C710 92 725 113 835 113 S985 92 1100 92" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 100 C710 100 725 105 835 105 S985 100 1100 100" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 108 C710 108 725 97 835 97 S985 108 1100 108" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 116 C710 116 725 89 835 89 S985 116 1100 116" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
+<path d="M555 124 C710 124 725 81 835 81 S985 124 1100 124" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 132 C710 132 725 73 835 73 S985 132 1100 132" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 140 C710 140 725 65 835 65 S985 140 1100 140" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 148 C710 148 725 57 835 57 S985 148 1100 148" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
+<path d="M555 156 C710 156 725 49 835 49 S985 156 1100 156" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 164 C710 164 725 41 835 41 S985 164 1100 164" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 172 C710 172 725 33 835 33 S985 172 1100 172" fill="none" stroke="#acafff" stroke-width="2"/>
+<path d="M555 180 C710 180 725 25 835 25 S985 180 1100 180" fill="none" stroke="#54dfbc" stroke-width="2" class="flow"/>
 </svg>

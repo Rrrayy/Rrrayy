@@ -1,0 +1,83 @@
+name: Profile visuals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
+permissions:
+  contents: write
+concurrency: profile-visuals
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read pinned parser source
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: Rrrayy/EvidenceOps
+          ref: 04b5539f68e86a43fd10bb0fba247c66a9af604e
+          path: source
+          persist-credentials: false
+      - name: Prepare parser showcase
+        id: build
+        continue-on-error: true
+        run: |
+          # Build the real C++20 parser from the pinned upstream revision.
+          cmake -S source/cpp/log_evidence_engine -B build/parser -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/parser --parallel 2
+          # Supply a small synthetic log so no personal or production log enters the demo.
+          printf '%s\n' '2026-12-01T10:00:00Z INFO api-server request_id=demo status=200' '2026-12-01T10:00:03Z ERROR api-server request_id=demo upstream timeout' > assets/demos/sample.log
+      - name: Generate contribution city
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: Rrrayy
+      - name: Generate coding habits
+        uses: lowlighter/metrics@latest
+        continue-on-error: true
+        with:
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          user: Rrrayy
+          base: ""
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          config_timezone: Asia/Shanghai
+          filename: assets/habits.svg
+          output_action: none
+      - name: Record terminal tour
+        if: steps.build.outcome == 'success'
+        uses: charmbracelet/vhs-action@v3
+        continue-on-error: true
+        with:
+          path: assets/demos/parser.tape
+      - name: Refresh contribution maze
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 assets/demos/maze.py
+      - name: Publish only generated assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Copy successful results and preserve earlier images on failure.
+          if test -s /metrics_renders/assets/habits.svg; then cp /metrics_renders/assets/habits.svg assets/habits.svg; fi
+          if test -s profile-3d-contrib/profile-night-rainbow.svg; then cp profile-3d-contrib/profile-night-rainbow.svg assets/city.svg; fi
+          # Insert only existing assets into the profile.
+          python3 assets/demos/refresh.py
+          # Restrict publication to profile assets.
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/maze-light.svg assets/maze-dark.svg
+          for item in assets/habits.svg assets/city.svg assets/demos/parser.gif; do
+            if test -s "$item"; then git add "$item"; else echo "::warning::Missing $item"; fi
+          done
+          if test -s assets/demos/interview.png; then git add assets/demos/interview.png; fi
+          if test -s assets/demos/gameplay.gif; then git add assets/demos/gameplay.gif; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh profile visuals"
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "HEAD:$GITHUB_REF"
