@@ -6,7 +6,7 @@
 
 | 上游项目 | 改动 | 状态 |
 | --- | --- | --- |
-| [nlohmann/json #6256](https://github.com/nlohmann/json/pull/6256) | 单操作 JSON Patch 使用 `string_view` 查找长键，避免临时分配 | [已获批准](https://github.com/nlohmann/json/pull/6256#pullrequestreview-6410522370) |
+| [nlohmann/json #6256](https://github.com/nlohmann/json/pull/6256) | 单操作 JSON Patch 用 `string_view` 查找长键。33 字符键的 `json` 基准中，耗时降低 19.2%–22.8% | 已合并 |
 | [Apache Traffic Server #14232](https://github.com/apache/trafficserver/pull/14232) | 修正 `TSHttpSsnReenable` 的回调事件码 | 已合并 |
 | [Apache Traffic Server #14230](https://github.com/apache/trafficserver/pull/14230) | 清除 `schedule_spawn` 返回事件上残留的分配标记 | 已合并 |
 
