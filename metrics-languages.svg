@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="263.8658998281001" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="263.8658998281001" y="0" width="73.1035289098672" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="336.9694287379673" y="0" width="56.53583034951458" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="393.5052590874819" y="0" width="37.00692504502819" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="430.5121841325101" y="0" width="11.379618170058848" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="441.8918023025689" y="0" width="9.535836052895435" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="451.4276383554643" y="0" width="4.436746654681962" height="8" fill="#ff5a03"/>
-                    <rect mask="url(#languages-bar)" x="455.8643850101463" y="0" width="4.135614989853686" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="259.0526670964723" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="259.0526670964723" y="0" width="76.12641393242286" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="335.17908102889515" y="0" width="55.504548515350656" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="390.68362954424583" y="0" width="36.625349105118396" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="427.30897864936424" y="0" width="12.046386759924866" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="439.3553654092891" y="0" width="10.662979162488156" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="450.0183445717772" y="0" width="5.625840391586784" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="455.644184963364" y="0" width="4.35581503663595" height="8" fill="#ff5a03"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                             </div>
                             <small>
                                 <div>5.03 MB</div>
-                                <div>57.36%</div>
+                                <div>56.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>1.08 MB</div>
-                                <div>12.29%</div>
+                                <div>12.07%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -64,20 +64,20 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>216 kB</div>
-                                <div>2.47%</div>
+                                <div>233 kB</div>
+                                <div>2.62%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#ff5a03" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#41b883" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Astro
+                                Vue
                             </div>
                             <small>
-                                <div>84.5 kB</div>
-                                <div>0.96%</div>
+                                <div>109 kB</div>
+                                <div>1.22%</div>
                             </small>
                         </div>
                     </section>
@@ -90,8 +90,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.39 MB</div>
-                                <div>15.89%</div>
+                                <div>1.48 MB</div>
+                                <div>16.55%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -102,8 +102,8 @@
                                 C++
                             </div>
                             <small>
-                                <div>705 kB</div>
-                                <div>8.04%</div>
+                                <div>710 kB</div>
+                                <div>7.96%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -114,20 +114,20 @@
                                 CSS
                             </div>
                             <small>
-                                <div>181 kB</div>
-                                <div>2.07%</div>
+                                <div>206 kB</div>
+                                <div>2.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#ff5a03" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                C
+                                Astro
                             </div>
                             <small>
-                                <div>78.8 kB</div>
-                                <div>0.9%</div>
+                                <div>84.5 kB</div>
+                                <div>0.95%</div>
                             </small>
                         </div>
                     </section>
