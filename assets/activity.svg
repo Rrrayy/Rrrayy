@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 244" width="970" height="244" role="img">
-<title>2026-11-20 — 2026-12-20 · 194 contributions</title>
+<title>2026-11-20 — 2026-12-20 · 196 contributions</title>
 <style>text{font:14px Arial,sans-serif;fill:#687489}.title{font:bold 19px Arial,sans-serif;fill:#25324a}.bg{fill:#f6f8fb}@media(prefers-color-scheme:dark){text{fill:#abb8cb}.title{fill:#eef2fa}.bg{fill:#101620}}</style>
 <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#8172ec" stop-opacity=".32"/><stop offset="1" stop-color="#8172ec" stop-opacity=".02"/></linearGradient></defs>
 <rect class="bg" width="970" height="244" rx="15"/>
-<text class="title" x="30" y="36">194 contributions · 31 days</text>
+<text class="title" x="30" y="36">196 contributions · 31 days</text>
 <text x="930" y="36" text-anchor="end">2026-11-20 — 2026-12-20</text>
 <path d="M56 197H926" stroke="#8994ad" opacity=".2"/><text x="42" y="202" text-anchor="end">0</text>
 <path d="M56 165H926" stroke="#8994ad" opacity=".2"/><text x="42" y="170" text-anchor="end">17</text>
 <path d="M56 133H926" stroke="#8994ad" opacity=".2"/><text x="42" y="138" text-anchor="end">34</text>
 <path d="M56 101H926" stroke="#8994ad" opacity=".2"/><text x="42" y="106" text-anchor="end">51</text>
 <path d="M56 69H926" stroke="#8994ad" opacity=".2"/><text x="42" y="74" text-anchor="end">68</text>
-<path d="M56 193.24 L85 197.00 L114 189.47 L143 195.12 L172 193.24 L201 187.59 L230 193.24 L259 193.24 L288 197.00 L317 197.00 L346 153.71 L375 185.71 L404 189.47 L433 149.94 L462 74.65 L491 183.82 L520 193.24 L549 187.59 L578 193.24 L607 195.12 L636 180.06 L665 197.00 L694 197.00 L723 197.00 L752 191.35 L781 185.71 L810 189.47 L839 191.35 L868 189.47 L897 183.82 L926 197.00V197H56Z" fill="url(#wash)"/><path d="M56 193.24 L85 197.00 L114 189.47 L143 195.12 L172 193.24 L201 187.59 L230 193.24 L259 193.24 L288 197.00 L317 197.00 L346 153.71 L375 185.71 L404 189.47 L433 149.94 L462 74.65 L491 183.82 L520 193.24 L549 187.59 L578 193.24 L607 195.12 L636 180.06 L665 197.00 L694 197.00 L723 197.00 L752 191.35 L781 185.71 L810 189.47 L839 191.35 L868 189.47 L897 183.82 L926 197.00" fill="none" stroke="#8978ef" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 193.24 L85 197.00 L114 189.47 L143 195.12 L172 193.24 L201 187.59 L230 193.24 L259 193.24 L288 197.00 L317 197.00 L346 153.71 L375 185.71 L404 189.47 L433 149.94 L462 74.65 L491 183.82 L520 193.24 L549 187.59 L578 193.24 L607 195.12 L636 180.06 L665 197.00 L694 197.00 L723 197.00 L752 191.35 L781 185.71 L810 189.47 L839 191.35 L868 189.47 L897 183.82 L926 193.24V197H56Z" fill="url(#wash)"/><path d="M56 193.24 L85 197.00 L114 189.47 L143 195.12 L172 193.24 L201 187.59 L230 193.24 L259 193.24 L288 197.00 L317 197.00 L346 153.71 L375 185.71 L404 189.47 L433 149.94 L462 74.65 L491 183.82 L520 193.24 L549 187.59 L578 193.24 L607 195.12 L636 180.06 L665 197.00 L694 197.00 L723 197.00 L752 191.35 L781 185.71 L810 189.47 L839 191.35 L868 189.47 L897 183.82 L926 193.24" fill="none" stroke="#8978ef" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="56" cy="193.24" r="3.6" fill="#19ac9b"><title>2026-11-20 · 2</title></circle>
 <text x="56" y="225" text-anchor="middle">11/20</text>
 <circle cx="85" cy="197.00" r="3.6" fill="#19ac9b"><title>2026-11-21 · 0</title></circle>
@@ -47,6 +47,6 @@
 <circle cx="839" cy="191.35" r="3.6" fill="#19ac9b"><title>2026-12-17 · 3</title></circle>
 <circle cx="868" cy="189.47" r="3.6" fill="#19ac9b"><title>2026-12-18 · 4</title></circle>
 <circle cx="897" cy="183.82" r="3.6" fill="#19ac9b"><title>2026-12-19 · 7</title></circle>
-<circle cx="926" cy="197.00" r="3.6" fill="#19ac9b"><title>2026-12-20 · 0</title></circle>
+<circle cx="926" cy="193.24" r="3.6" fill="#19ac9b"><title>2026-12-20 · 2</title></circle>
 <text x="926" y="225" text-anchor="middle">12/20</text>
 </svg>
