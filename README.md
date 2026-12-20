@@ -27,7 +27,7 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 <summary>终端演示 · 查看日志解析器的运行入口</summary>
 
 <!-- demo:start -->
-[查看解析器运行示例](https://github.com/Rrrayy/EvidenceOps/blob/main/cpp/log_evidence_engine/README.md)
+![解析器目录与说明](assets/demos/parser.gif)
 <!-- demo:end -->
 
 </details>
@@ -62,6 +62,17 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 ![最近 31 天的 GitHub 贡献趋势](assets/activity.svg)
 
 <!-- extras:start -->
+<details><summary>编程时段</summary>
+
+![编程时段](assets/habits.svg)
+
+</details>
+
+<details><summary>年度贡献城市</summary>
+
+![年度贡献城市](assets/city.svg)
+
+</details>
 <!-- extras:end -->
 
 <picture>
