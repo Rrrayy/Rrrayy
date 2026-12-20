@@ -55,8 +55,8 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 ## GitHub 活跃度
 
 <p align="center">
-	<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rrrayy&show_icons=true&hide_border=true&theme=transparent&hide_rank=true" alt="GitHub 统计">
-	<img width="49%" src="https://streak-stats.demolab.com/?user=Rrrayy&theme=transparent&hide_border=true" alt="连续贡献记录">
+	<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rrrayy&show_icons=true&hide_border=true&theme=transparent&hide_rank=true&v=1797745249" alt="GitHub 统计">
+	<img width="49%" src="https://streak-stats.demolab.com/?user=Rrrayy&theme=transparent&hide_border=true&v=1797745249" alt="连续贡献记录">
 </p>
 
 ![最近 31 天的 GitHub 贡献趋势](assets/activity.svg)
