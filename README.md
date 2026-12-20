@@ -62,12 +62,6 @@ LangGraph 编排单 Agent 的五个阶段，保留 Agent Loop 回退入口。系
 ![最近 31 天的 GitHub 贡献趋势](assets/activity.svg)
 
 <!-- extras:start -->
-<details><summary>编程时段</summary>
-
-![编程时段](assets/habits.svg)
-
-</details>
-
 <details><summary>年度贡献城市</summary>
 
 ![年度贡献城市](assets/city.svg)

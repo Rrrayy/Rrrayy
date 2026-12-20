@@ -37,18 +37,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           USERNAME: Rrrayy
-      - name: Generate coding habits
-        uses: lowlighter/metrics@latest
-        continue-on-error: true
-        with:
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          user: Rrrayy
-          base: ""
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          config_timezone: Asia/Shanghai
-          filename: assets/habits.svg
-          output_action: none
       - name: Record terminal tour
         if: steps.build.outcome == 'success'
         uses: charmbracelet/vhs-action@v3
@@ -65,7 +53,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # Copy successful results and preserve earlier images on failure.
-          if test -s /metrics_renders/assets/habits.svg; then cp /metrics_renders/assets/habits.svg assets/habits.svg; fi
           if test -s profile-3d-contrib/profile-night-rainbow.svg; then cp profile-3d-contrib/profile-night-rainbow.svg assets/city.svg; fi
           # Insert only existing assets into the profile.
           python3 assets/demos/refresh.py
@@ -73,7 +60,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md assets/maze-light.svg assets/maze-dark.svg
-          for item in assets/habits.svg assets/city.svg assets/demos/parser.gif; do
+          for item in assets/city.svg assets/demos/parser.gif; do
             if test -s "$item"; then git add "$item"; else echo "::warning::Missing $item"; fi
           done
           if test -s assets/demos/interview.png; then git add assets/demos/interview.png; fi
@@ -81,3 +68,4 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh profile visuals"
           git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "HEAD:$GITHUB_REF"
+
