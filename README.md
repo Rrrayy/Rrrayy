@@ -4,11 +4,10 @@
 
 ## 开源贡献
 
-| 上游项目 | 改动 | 状态 |
+| 上游项目 | PR / 改动 | 状态 |
 | --- | --- | --- |
-| [nlohmann/json #6256](https://github.com/nlohmann/json/pull/6256) | 单操作 JSON Patch 用 `string_view` 查找长键。33 字符键的 `json` 基准中，耗时降低 19.2%–22.8% | 已合并 |
-| [Apache Traffic Server #14232](https://github.com/apache/trafficserver/pull/14232) | 修正 `TSHttpSsnReenable` 的回调事件码 | 已合并 |
-| [Apache Traffic Server #14230](https://github.com/apache/trafficserver/pull/14230) | 清除 `schedule_spawn` 返回事件上残留的分配标记 | 已合并 |
+| [nlohmann/json](https://github.com/nlohmann/json) | [#6256](https://github.com/nlohmann/json/pull/6256) 单操作 JSON Patch 用 `string_view` 查找长键。33 字符键的 `json` 基准中，耗时降低 19.2%–22.8% | 已合并（1） |
+| [Apache Traffic Server](https://github.com/apache/trafficserver) | [#14441](https://github.com/apache/trafficserver/pull/14441) 修复 TSan 报的 `Histogram` 采样/汇总数据竞争<br>[#14232](https://github.com/apache/trafficserver/pull/14232) 修正 `TSHttpSsnReenable` 的回调事件码<br>[#14230](https://github.com/apache/trafficserver/pull/14230) 清除 `schedule_spawn` 返回事件上残留的分配标记 | 已合并（3） |
 
 ## [EvidenceOps](https://github.com/Rrrayy/EvidenceOps)　故障诊断工作台
 
